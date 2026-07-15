@@ -37,4 +37,4 @@ The analysis uses historical stock price data from Yahoo Finance to construct an
 
 ## Status
 
-🚧 Work in Progress
+Work in Progress
